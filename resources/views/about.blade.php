@@ -17,7 +17,7 @@
         </div>
     </nav>
     <main class="container py-5 text-center">
-        <h1 class="display-4 fw-bold">Welcome to Laravel on Render</h1>
+        <h1 class="display-4 fw-bold">About Us - Updated</h1>
         <p class="lead text-muted">A lightweight static website built with Laravel and deployed via Docker.</p>
         <a href="{{ route('about') }}" class="btn btn-primary btn-lg mt-3">Learn More</a>
     </main>
